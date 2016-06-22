@@ -4,6 +4,6 @@
 
 Esta es la sección de Cinthilla en el repo.
 
-[página nueva] (nuevo.md)
+[página nueva] (nuevo)
 
 
